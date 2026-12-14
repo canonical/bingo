@@ -94,7 +94,6 @@ Thinking about using the bingo Operator for your next project?
 
 ```{toctree}
 :hidden:
-:maxdepth: 1
 
 Tutorial <tutorial>
 how-to/index
