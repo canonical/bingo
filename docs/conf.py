@@ -228,11 +228,8 @@ myst_fence_as_directive = {"mermaid"}
 # Excludes files or directories from processing
 exclude_patterns = [
     ".venv*",
-<<<<<<< before updating
     "superpowers",
-=======
     "_dev",
->>>>>>> after updating
 ]
 
 html_css_files = [
