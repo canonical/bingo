@@ -1,4 +1,4 @@
-# Changelog
+<!-- # Changelog (H1 header in docs/changelog.md) -->
 
 ## Unreleased
 
